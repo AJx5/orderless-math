@@ -70,6 +70,12 @@ on the same idea. It uses a purpose-built equation language and solver instead o
 permutation as a *correctness test* of the solver, and adds the linear-system stage and
 error-feedback repair. No code or data from the paper was used. The problems are original, not GSM8K.
 
+### People and resources
+
+- **Xiaocheng Yang, Bingsen Chen and Prof. Yik-Cheung (Wilson) Tam** (NYU): the paper above, the seed of this project.
+- **Models and runtime:** local models served with [Ollama](https://ollama.com): Meta's Llama 3.1 8B ("Built with Llama", used under the Llama 3.1 Community License), and Alibaba's Qwen2.5-Coder 14B (Qwen team, Apache 2.0).
+- **Development:** built with [Claude Code](https://claude.com/claude-code) (Anthropic) as an AI pair programmer.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
